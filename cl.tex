@@ -1,5 +1,4 @@
-
-\documentclass[12pt,a4paper]{article}
+\documentclass[10pt,a4paper]{article}
 
 % =========================================================
 % PACKAGES
@@ -23,71 +22,101 @@
 \usepackage{tabularx}
 \usepackage{parskip}
 \usepackage{setspace}
-\usepackage{fancyhdr}
 \usepackage{hyperref}
 
 % =========================================================
 % DOCUMENT CONFIGURATION
 % =========================================================
 
-\definecolor{accent}{HTML}{263746}
+\definecolor{textcolor}{HTML}{263746}
 \definecolor{secondary}{HTML}{667788}
 
 \hypersetup{
     colorlinks=true,
-    urlcolor=accent,
-    linkcolor=accent,
+    urlcolor=textcolor,
+    linkcolor=textcolor,
     pdfborder={0 0 0}
 }
 
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{10pt}
-
 \renewcommand{\familydefault}{\sfdefault}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\setstretch{1.2}
+\pagestyle{empty}
+
+% =========================================================
+% REUSABLE FORMATTING
+% =========================================================
+
+\newcommand{\smallgap}{\vspace{1mm}}
+\newcommand{\paragraphgap}{\vspace{3mm}}
+\newcommand{\sectiongap}{\vspace{5mm}}
+
+\newcommand{\contacttext}[1]{
+    {\small\color{secondary}#1}
+}
+
+\newcommand{\bodytext}[1]{
+    #1\par
+}
 
 % =========================================================
 % SENDER INFORMATION
 % =========================================================
 
-\newcommand{\sendername}{Ibrahim Otter}
-\newcommand{\senderaddress}{Estuary Drive 12}
-\newcommand{\sendercity}{22850 Riverside}
-\newcommand{\senderphone}{1 23 456 789}
-\newcommand{\senderemail}{please@otter.me}
+\newcommand{\sendername}{Joseph Chay}
+\newcommand{\senderrole}{{SENDERROLE}}
+
+\newcommand{\senderaddress}{15, Jalan Tar Timur 6}
+\newcommand{\sendercity}{48000 Rawang, Selangor, Malaysia}
+\newcommand{\senderphone}{+60 16 313 9132}
+\newcommand{\senderemail}{josephemmanuelchay@gmail.com}
 
 % =========================================================
 % RECIPIENT INFORMATION
 % =========================================================
 
-\newcommand{\recipient}[1]{%
-    \gdef\recipientdetails{#1}%
+\newcommand{\companyname}{{COMPANYNAME}}
+\newcommand{\recipientname}{Hiring Manager}
+\newcommand{\recipientaddress}{{RECIPIENTADDRESS}}
+\newcommand{\recipientcity}{{RECIPIENTCITY}}
+
+\newcommand{\recipientdetails}{
+    \companyname\\
+    \recipientname\\
+    \recipientaddress\\
+    \recipientcity
 }
 
-\newcommand{\subject}[1]{%
-    \gdef\letterSubject{#1}%
+% =========================================================
+% APPLICATION INFORMATION
+% =========================================================
+
+\newcommand{\jobtitle}{\senderrole}
+\newcommand{\companyindustry}{{COMPANYINDUSTRY}}
+
+\newcommand{\applicationtitle}{
+    % Application as \jobtitle\ at \companyname
+    Application as \jobtitle
 }
 
-\newcommand{\recipientdetails}{}
-\newcommand{\letterSubject}{}
+\newcommand{\salutation}{Dear Sir or Madam,}
+\newcommand{\closing}{Sincerely,}
+
+% =========================================================
+% DATE CONFIGURATION
+% =========================================================
+
+\newcommand{\letterdate}{\today}
 
 % =========================================================
 % SIGNATURE CONFIGURATION
 % =========================================================
 
-% Signature image filename
-\newcommand{\signatureimage}{sample-sig-cropped.png}
-
-% Signature display width
+\newcommand{\signatureimage}{signature-cropped.png}
 \newcommand{\signaturewidth}{3cm}
-
-% Image cropping dimensions
-% Order: LEFT BOTTOM RIGHT TOP
-% Values are in bp.
-
-\newcommand{\signatureleft}{10bp}
-\newcommand{\signaturebottom}{10bp}
-\newcommand{\signatureright}{10bp}
-\newcommand{\signaturetop}{10bp}
 
 % =========================================================
 % DOCUMENT
@@ -95,92 +124,133 @@
 
 \begin{document}
 
-\thispagestyle{empty}
-
 % =========================================================
-% SENDER INFORMATION
+% HEADER
 % =========================================================
 
-\begin{flushright}
+\noindent
+\hfill
+\begin{minipage}[t]{0.45\textwidth}
 
-    {\Large\bfseries\color{accent}\sendername}
+    \vspace{0pt}
+    \raggedleft
 
-    \vspace{2mm}
+    {\fontsize{21}{25}\selectfont
+    \bfseries\color{textcolor}
+    \sendername}
 
-    {\small
+    \smallgap
+
+    \contacttext{
         \senderaddress\\
         \sendercity\\
         \senderphone\\
         \href{mailto:\senderemail}{\senderemail}
+
+        \vspace{7mm}
+
+        \letterdate
     }
 
-\end{flushright}
-
-\vspace{12mm}
+\end{minipage}
 
 % =========================================================
-% RECIPIENT INFORMATION
+% RECIPIENT
 % =========================================================
 
-\recipient{
-    River Tech\\
-    Main Street 127\\
-    87630 Waterfall
-}
+\vspace{19mm}
 
-\begin{flushleft}
+{\normalsize\color{textcolor}
     \recipientdetails
-\end{flushleft}
-
-\vspace{10mm}
-
-% =========================================================
-% SUBJECT
-% =========================================================
-
-\subject{
-    Application as Warehouse Assistant at River Tech
 }
 
-{\large\bfseries\color{accent}\letterSubject}
+% =========================================================
+% APPLICATION TITLE
+% =========================================================
 
-\vspace{8mm}
+\vspace{14mm}
+
+{\Large
+\bfseries
+\color{textcolor}
+\applicationtitle
+}
 
 % =========================================================
 % LETTER BODY
 % =========================================================
 
-\setstretch{1.15}
+\sectiongap
 
-Dear Sir or Madam,
+\salutation
 
-I want to introduce myself as an applicant for the Warehouse
-position at River Tech, the leading supplier of plumbing supplies.
-As an experienced warehouse worker, I am confident that River Tech
-is an excellent place for me to utilize my skills.
+\paragraphgap
 
-During my previous role in a warehouse position at Crane \& Jenkins,
-my responsibilities included shipping and receiving products,
-preparing orders, sorting, placing, and organizing items, taking
-inventory, and upholding all safety standards. Safety has always
-been one of my biggest priorities in the workplace and my personal
-life, as my father was paralyzed in a warehouse accident when I was
-a child.
+\bodytext{
+    I am writing to express my interest in the \jobtitle\ position
+    % at \companyname, a company operating within the
+    at \companyname,
+    \companyindustry\ sector. With background experience in toolkiting and
+    automation scripting, alongside full-stack development
+    across frontend and backend technologies, I am confident
+    in my ability to contribute to your technical operations
+    and development initiatives.
+}
 
-I appreciate your consideration of me as a candidate for the
-Warehouse position at River Tech. I look forward to hearing more
-about the company and the expectations of the Warehouse position.
+\paragraphgap
 
-Sincerely,
+\bodytext{
+    During my employment at IPS Software Sdn. Bhd., 
+    I contributed to responsive web and mobile applications
+    for enterprise clients, and designed, modified, and maintained
+    software applications, and on the side mentored interns. I also integrated third-party APIs and
+    worked with RESTful services using Postman. Previously, during
+    my cybersecurity internship at Spectrum Edge Sdn. Bhd.,
+    I participated in security proof-of-concept projects, configured
+    firewall rules and security policies, and developed Python
+    scripts for Fortinet configuration conversions. These
+    experiences strengthened my programming, problem-solving,
+    and collaborative development capabilities.
+}
+
+\paragraphgap
+
+\bodytext{
+    Beyond technical expertise that translate into opportunities,
+    I also place considerable importance
+    on workplace safety, effective communication, and work motivation.
+    These values I carry along into team collaborations, and project managements.
+}
+
+\paragraphgap
+
+\bodytext{
+    I would welcome further correspondence to contribute my experience
+    and dedication to \companyname. Thank you for your time and
+    consideration. I look forward to discussing my application
+    further.
+}
 
 % =========================================================
-% SIGNATURE IMAGE
+% SIGNATURE
 % =========================================================
 
-\vspace{12mm}
+\vspace{11mm}
+
+\closing
+
+\vspace{5mm}
 
 \includegraphics[
     width=\signaturewidth
 ]{\signatureimage}
+
+% \vspace{2mm}
+
+% {\normalsize
+% \bfseries
+% \color{textcolor}
+% \sendername
+% }
 
 \end{document}
