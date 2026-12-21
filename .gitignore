@@ -8,3 +8,5 @@ build/
 *.bbl
 *.blg
 *.out
+
+__pycache__/
