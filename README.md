@@ -17,9 +17,11 @@ cd supplements
 py crop_signature.py "signature.{ext}"
 ```
 
-more info @ [supplements\README.md](supplements\README.md)
+Cover letter line up from `cl.tex` template attributed to: https://tex.stackexchange.com/questions/687931/how-to-get-rid-of-some-lines-in-the-ottercv
 
-Generate PDFs:
+more automation info @ [supplements\README.md](supplements\README.md)
+
+Generate PDFs (sample):
 ```bash
 pdflatex rs.tex
 pdflatex cl.tex
