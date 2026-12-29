@@ -1,0 +1,467 @@
+# Skills and tool names, written the way their makers write them. The editor uses this list to find skills in a job ad,
+# to leave these names alone when it checks the spelling, and to point out names that are written differently.
+# One per line, with other ways to write it after a colon. Add your own; lines that start with # are remarks.
+
+# Programming languages
+Python
+Java
+JavaScript: ECMAScript
+TypeScript
+C++: cpp
+C#: csharp
+Go: Golang
+Rust
+Ruby
+PHP
+Swift
+Kotlin
+Scala
+Dart
+Perl
+Lua
+Haskell
+Elixir
+Erlang
+Clojure
+F#
+Julia
+R
+MATLAB
+Fortran
+COBOL
+Assembly
+Objective-C
+Visual Basic: VB.NET
+Bash: shell scripting
+PowerShell
+SQL
+PL/SQL
+T-SQL
+GLSL
+HLSL
+Verilog
+VHDL
+Solidity
+Groovy
+
+# Web
+HTML: HTML5
+CSS: CSS3
+Sass: SCSS
+Less
+React: ReactJS, React.js
+React Native
+Next.js: NextJS
+Vue: Vue.js, VueJS
+Nuxt: Nuxt.js, NuxtJS
+Angular: AngularJS
+Svelte: SvelteKit
+Node.js: NodeJS
+Express: Express.js, ExpressJS
+NestJS
+Deno
+jQuery
+Three.js: ThreeJS
+D3.js: D3
+Anime.js: AnimeJS
+GSAP
+ScrollTrigger
+Framer Motion
+WebGL
+WebSockets: WebSocket
+Tailwind CSS: Tailwind, TailwindCSS
+Bootstrap
+Material UI: MUI
+Redux
+XState
+Vite
+Webpack
+Babel
+ESLint
+Prettier
+npm
+Yarn
+Electron
+WordPress
+Shopify
+Laravel
+Symfony
+Composer
+Django
+Flask
+FastAPI
+Ruby on Rails: Rails
+Spring Boot: Spring
+Hibernate
+ASP.NET
+.NET: dotnet
+REST APIs: REST API, RESTful, RESTful API, RESTful APIs
+GraphQL
+gRPC
+Postman
+Swagger: OpenAPI
+OAuth
+JSON
+XML
+YAML
+TOML
+CSV
+SEO
+Web accessibility: WCAG
+Responsive design
+Progressive web apps: PWA
+
+# Mobile and games
+Android
+iOS
+Flutter
+SwiftUI
+Xcode
+Android Studio
+Unity
+Unreal Engine
+Godot
+Pygame
+Blender
+MuJoCo
+
+# Data and databases
+MySQL
+PostgreSQL: Postgres
+SQLite
+MongoDB
+Redis
+Oracle
+SQL Server: MSSQL
+MariaDB
+InnoDB
+Cassandra
+DynamoDB
+Elasticsearch
+Neo4j
+Firebase: Firestore
+Supabase
+Snowflake
+BigQuery
+Redshift
+Databricks
+Apache Spark: Spark, PySpark
+Hadoop
+Kafka
+Airflow
+dbt
+ETL
+Data warehousing: data warehouse
+Data pipelines: data pipeline
+Data modelling: data modeling
+Data engineering
+Data mining
+Data cleaning
+Data visualisation: data visualization
+Data analysis: data analytics
+Data science
+Big data
+Business intelligence
+Power BI
+Tableau
+Looker
+Excel: Microsoft Excel
+Google Sheets
+SPSS
+SAS
+Stata
+Statistics: statistical analysis
+A/B testing
+
+# Artificial intelligence
+Machine learning
+Deep learning
+Artificial intelligence
+Neural networks: neural network
+Reinforcement learning
+Computer vision
+Image classification
+Object detection
+Natural language processing: NLP
+Large language models: LLM, LLMs, large language model
+Generative AI: GenAI
+Prompt engineering
+Retrieval-augmented generation
+Speech recognition
+Recommender systems: recommendation systems
+Time series: time series analysis
+Feature engineering
+MLOps
+Quantum computing
+Quantum machine learning
+PyTorch
+TensorFlow
+Keras
+scikit-learn: sklearn
+NumPy
+pandas
+SciPy
+Matplotlib
+Seaborn
+OpenCV
+Hugging Face
+LangChain
+spaCy
+NLTK
+XGBoost
+CUDA
+Qiskit
+PennyLane
+Jupyter: Jupyter Notebook, Jupyter Notebooks
+Anaconda
+Google Colab: Colab
+ChatGPT
+OpenAI
+ElevenLabs
+Cartesia
+Suno
+Superpixel
+
+# Cloud, systems and security
+AWS: Amazon Web Services
+Azure: Microsoft Azure
+Google Cloud: GCP, Google Cloud Platform
+Docker
+Kubernetes: k8s
+Terraform
+Ansible
+Vagrant
+Jenkins
+GitHub Actions
+GitLab CI
+CI/CD: continuous integration, continuous delivery, continuous deployment
+DevOps
+Microservices: microservice
+Serverless
+Linux
+Unix
+Ubuntu
+Windows Server
+Nginx
+Apache
+VMware
+CMake
+Prometheus
+Grafana
+Networking
+TCP/IP
+Cybersecurity: cyber security, information security
+Penetration testing: pen testing
+Fortinet
+Firewalls: firewall
+Cloud computing
+System administration
+Embedded systems
+Internet of Things: IoT
+Arduino
+Raspberry Pi
+Robotics
+ROS
+PLC
+
+# Ways of working in software
+Git
+GitHub
+GitLab
+Bitbucket
+Version control
+Jira
+Confluence
+Trello
+Notion
+Slack
+Agile
+Scrum
+Kanban
+Test-driven development: TDD
+Unit testing: unit tests
+Automated testing: test automation
+Selenium
+Cypress
+Playwright
+Jest
+JUnit
+Quality assurance: QA
+Code review: code reviews
+Debugging
+Software architecture
+System design
+Object-oriented programming: OOP
+Data structures
+Algorithms
+Software development
+Web development
+Full-stack development: full stack, full-stack
+Front-end development: frontend, front-end, front end
+Back-end development: backend, back-end, back end
+Mobile development: mobile application development, mobile app development
+API integration: API integrations
+Visual Studio
+VS Code: VSCode, Visual Studio Code
+IntelliJ: IntelliJ IDEA
+PyCharm
+Eclipse
+Technical documentation
+Technical support
+
+# Design and media
+Figma
+Sketch
+Adobe XD
+Photoshop: Adobe Photoshop
+Illustrator: Adobe Illustrator
+InDesign: Adobe InDesign
+Premiere Pro: Adobe Premiere Pro
+After Effects: Adobe After Effects
+Lightroom
+Canva
+User experience: UX, UX design
+User interface: UI, UI design
+User research
+Wireframing: wireframes, wireframe
+Prototyping: prototypes
+Graphic design
+Video editing
+Photography
+Animation
+Branding
+Typography
+
+# Engineering
+AutoCAD
+SolidWorks
+Revit
+ANSYS
+Simulink
+CAD
+Mechanical design
+Electrical engineering
+Civil engineering
+Lean manufacturing
+Six Sigma
+Process improvement
+
+# Research and writing
+Research
+Literature review: literature reviews
+Academic writing
+Technical writing
+Scientific writing
+LaTeX
+TikZ
+Markdown
+Copywriting
+Editing
+Proofreading
+Translation
+Teaching
+Mentoring
+Tutoring
+Curriculum development
+Grant writing
+Survey design
+Experimental design
+
+# Business
+Project management
+Product management
+Stakeholder management: stakeholder engagement
+Programme management: program management
+Change management
+Risk management
+Operations management
+Supply chain: supply chain management
+Logistics
+Inventory management
+Procurement
+Quality control
+Business analysis
+Business development
+Strategic planning
+Market research
+Market analysis
+Marketing: marketing strategy
+Digital marketing
+Content marketing
+Social media: social media management
+Email marketing
+Google Analytics
+Google Ads
+CRM
+Salesforce
+HubSpot
+SAP
+ERP
+Sales
+Negotiation
+Account management
+Customer service: customer support
+Customer relationship management
+Event planning: event management
+Human resources: HR
+Recruitment: recruiting
+Training
+Onboarding
+
+# Finance
+Accounting
+Bookkeeping
+Auditing
+Budgeting: budget management
+Forecasting
+Financial analysis
+Financial modelling: financial modeling
+Financial reporting
+Payroll
+Taxation
+Compliance
+QuickBooks
+Xero
+
+# Health and hospitality
+Patient care
+First aid
+Health and safety
+Food safety
+Cash handling
+Warehouse operations
+Forklift
+
+# How you work
+Leadership: team leadership
+Teamwork: team player, collaboration, collaborative
+Communication: communication skills
+Problem solving: problem-solving
+Critical thinking
+Analytical skills: analytical thinking
+Time management
+Organisation: organisational skills, organizational skills
+Attention to detail: detail-oriented, detail oriented
+Adaptability: adaptable
+Creativity
+Presentation skills: presentations
+Decision making: decision-making
+Multitasking
+Initiative: self-motivated, self-starter
+Microsoft Office: MS Office, Microsoft 365
+PowerPoint
+Microsoft Word: MS Word
+
+# Languages
+English
+Malay: Bahasa Malaysia, Bahasa Melayu
+Mandarin: Chinese
+Cantonese
+Tamil
+Japanese
+Korean
+French
+German
+Spanish
+Arabic
+Indonesian: Bahasa Indonesia

@@ -1,6 +1,11 @@
 *.synctex.gz
 
 build/
+letters/
+resumes/
+applications/
+attachments/
+editor/dictionary.txt
 .venv/
 
 *.log
